@@ -1,20 +1,5 @@
 [
   {
-    "timestamp": "2026-05-26 20:36:16 UTC",
-    "date": "2026-05-26",
-    "scope": "runtime",
-    "type": "feat",
-    "module": "Edge AI & Systems Telemetry",
-    "title": "update edge node heartbeat telemetry and health status",
-    "highlights": [
-      "Historical system benchmark & kernel telemetry verification"
-    ],
-    "telemetry": {
-      "status": "verified",
-      "cycle": "production"
-    }
-  },
-  {
     "timestamp": "2026-05-26 22:31:25 UTC",
     "date": "2026-05-26",
     "scope": "runtime",
@@ -869,6 +854,24 @@
       "fps": 42.8,
       "resolution": "640x480",
       "precision": "FP16"
+    }
+  },
+  {
+    "timestamp": "2026-12-03 20:28:38 UTC",
+    "date": "2026-12-03",
+    "scope": "edge-ai",
+    "type": "perf",
+    "module": "Edge AI Inference Engine",
+    "title": "optimize INT8 quantization pipeline and inference throughput",
+    "highlights": [
+      "Recorded INT8 vs FP16 latency and throughput benchmarks",
+      "Optimized memory footprint for ONNX / TensorRT runtime execution",
+      "Synced edge inference telemetry logs"
+    ],
+    "telemetry": {
+      "metric": "latency_ms",
+      "target": "ARM Cortex-M / Raspberry Pi",
+      "framework": "ONNX/TFLite"
     }
   }
 ]
