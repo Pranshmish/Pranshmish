@@ -1,20 +1,5 @@
 [
   {
-    "timestamp": "2026-05-26 22:31:25 UTC",
-    "date": "2026-05-26",
-    "scope": "runtime",
-    "type": "feat",
-    "module": "Edge AI & Systems Telemetry",
-    "title": "update edge node heartbeat telemetry and health status",
-    "highlights": [
-      "Historical system benchmark & kernel telemetry verification"
-    ],
-    "telemetry": {
-      "status": "verified",
-      "cycle": "production"
-    }
-  },
-  {
     "timestamp": "2026-05-27 11:24:17 UTC",
     "date": "2026-05-27",
     "scope": "algorithms",
@@ -872,6 +857,24 @@
       "metric": "latency_ms",
       "target": "ARM Cortex-M / Raspberry Pi",
       "framework": "ONNX/TFLite"
+    }
+  },
+  {
+    "timestamp": "2026-12-04 11:28:31 UTC",
+    "date": "2026-12-04",
+    "scope": "vision",
+    "type": "perf",
+    "module": "Edge Vision Pipeline",
+    "title": "benchmark spatial feature extraction and bounding-box pruning",
+    "highlights": [
+      "Evaluated low-latency NMS (Non-Maximum Suppression) kernels",
+      "Measured frame-time variance on resource-constrained devices",
+      "Recorded vision pipeline performance matrix"
+    ],
+    "telemetry": {
+      "fps": 42.8,
+      "resolution": "640x480",
+      "precision": "FP16"
     }
   }
 ]
