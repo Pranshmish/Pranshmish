@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24 01:28:53 UTC",
-    "date": "2026-10-24",
-    "scope": "architecture",
-    "type": "docs",
-    "module": "System Architecture",
-    "title": "document decentralized edge node failover and topology specs",
-    "highlights": [
-      "Updated network topology graph for autonomous edge clusters",
-      "Defined node self-healing protocol during intermittent connectivity",
-      "Refreshed architectural decision record (ADR)"
-    ],
-    "telemetry": {
-      "spec_version": "v2.4",
-      "topology": "Peer-to-Peer Mesh",
-      "consensus": "Raft-Light"
-    }
-  },
-  {
     "timestamp": "2026-10-25 00:55:40 UTC",
     "date": "2026-10-25",
     "scope": "agents",
@@ -905,6 +887,24 @@
       "cluster_status": "healthy",
       "memory_usage_pct": 34.2,
       "uptime_hours": 312
+    }
+  },
+  {
+    "timestamp": "2026-12-17 01:20:22 UTC",
+    "date": "2026-12-17",
+    "scope": "vision",
+    "type": "perf",
+    "module": "Edge Vision Pipeline",
+    "title": "benchmark spatial feature extraction and bounding-box pruning",
+    "highlights": [
+      "Evaluated low-latency NMS (Non-Maximum Suppression) kernels",
+      "Measured frame-time variance on resource-constrained devices",
+      "Recorded vision pipeline performance matrix"
+    ],
+    "telemetry": {
+      "fps": 42.8,
+      "resolution": "640x480",
+      "precision": "FP16"
     }
   }
 ]
