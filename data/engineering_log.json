@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-10-29 23:51:43 UTC",
-    "date": "2026-10-29",
-    "scope": "edge-ai",
-    "type": "perf",
-    "module": "Edge AI Inference Engine",
-    "title": "optimize INT8 quantization pipeline and inference throughput",
-    "highlights": [
-      "Recorded INT8 vs FP16 latency and throughput benchmarks",
-      "Optimized memory footprint for ONNX / TensorRT runtime execution",
-      "Synced edge inference telemetry logs"
-    ],
-    "telemetry": {
-      "metric": "latency_ms",
-      "target": "ARM Cortex-M / Raspberry Pi",
-      "framework": "ONNX/TFLite"
-    }
-  },
-  {
     "timestamp": "2026-10-30 23:31:31 UTC",
     "date": "2026-10-30",
     "scope": "architecture",
@@ -904,6 +886,24 @@
       "instruction_set": "NEON / AVX2",
       "speedup_factor": "2.8x",
       "cache_hit_rate": "98.2%"
+    }
+  },
+  {
+    "timestamp": "2026-12-20 23:13:19 UTC",
+    "date": "2026-12-20",
+    "scope": "vision",
+    "type": "perf",
+    "module": "Edge Vision Pipeline",
+    "title": "benchmark spatial feature extraction and bounding-box pruning",
+    "highlights": [
+      "Evaluated low-latency NMS (Non-Maximum Suppression) kernels",
+      "Measured frame-time variance on resource-constrained devices",
+      "Recorded vision pipeline performance matrix"
+    ],
+    "telemetry": {
+      "fps": 42.8,
+      "resolution": "640x480",
+      "precision": "FP16"
     }
   }
 ]
