@@ -62,20 +62,20 @@ def render_city(days, total_year, dark=True):
     total, max_day, active_days, best_streak = compute_stats(days)
 
     if dark:
-        bg0, bg1, border = "#020408", "#080D16", "rgba(255,255,255,0.14)"
-        plate_top, plate_l, plate_r = "#0E1522", "#080D16", "#04070D"
-        title_col, sub_col, hud_bg = "#FFFFFF", "#94A3B8", "rgba(10,14,22,0.88)"
-        # level 0..4 — Architectural Glass & Titanium -> SynapSense Electric Blue -> Frosted Ice Peak
+        bg0, bg1, border = "#00050A", "#000E1E", "rgba(0,240,248,0.42)"
+        plate_top, plate_l, plate_r = "#001C38", "#001022", "#000814"
+        title_col, sub_col, hud_bg = "#FFFFFF", "#E8F8F8", "rgba(0,24,48,0.92)"
+        # Exact SynapSense Logo Palette: Deep Cobalt -> Mid Blue -> Neon Aqua Glow
         palette = [
-            ("#131B29", "#0C121D", "#070B12"),  # 0
-            ("#0C3554", "#08243A", "#051726"),  # 1
-            ("#0369A1", "#024E78", "#013654"),  # 2
-            ("#0EA5E9", "#0284C7", "#0369A1"),  # 3
-            ("#7DD3FC", "#00D4FF", "#0284C7"),  # 4
+            ("#001A33", "#001022", "#000914"),  # 0
+            ("#003870", "#00264D", "#001A36"),  # 1
+            ("#005898", "#003E6E", "#002A4D"),  # 2
+            ("#0098D8", "#006EA0", "#004B70"),  # 3
+            ("#00F0F8", "#00A8B8", "#007382"),  # 4
         ]
-        accent = "#00D4FF"
-        accent2 = "#E0F2FE"
-        glow_col = "#00D4FF"
+        accent = "#00F0F8"
+        accent2 = "#FFFFFF"
+        glow_col = "#00F0F8"
     else:
         bg0, bg1, border = "#FFFFFF", "#F1F5F9", "rgba(37,99,235,0.22)"
         plate_top, plate_l, plate_r = "#E2E8F0", "#CBD5E1", "#94A3B8"
@@ -176,8 +176,8 @@ def render_city(days, total_year, dark=True):
                 seen_months.add(ym)
                 mx, my = iso(w_idx, 7.6)
                 month_labels.append(
-                    f'<text x="{mx:.1f}" y="{my + 16:.1f}" font-family="\'SF Mono\',monospace" '
-                    f'font-size="9" fill="{sub_col}" text-anchor="middle">{dt.strftime("%b").upper()}</text>'
+                    f'<text x="{mx:.1f}" y="{my + 19:.1f}" font-family="\'SF Mono\',monospace" '
+                    f'font-size="12.5" fill="{sub_col}" text-anchor="middle" font-weight="700">{dt.strftime("%b").upper()}</text>'
                 )
 
     display_total = max(total, total_year)
@@ -193,9 +193,9 @@ def render_city(days, total_year, dark=True):
       <stop offset="100%" stop-color="{bg0}" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="c3Bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#075985"/>
-      <stop offset="50%" stop-color="#00D4FF"/>
-      <stop offset="100%" stop-color="#E0F2FE"/>
+      <stop offset="0%" stop-color="#003870"/>
+      <stop offset="50%" stop-color="#00F0F8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
     <filter id="c3Soft" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
@@ -212,23 +212,23 @@ def render_city(days, total_year, dark=True):
     <circle cx="30" cy="30" r="3.6" fill="{accent2}" filter="url(#c3Soft)">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="44" y="34" font-family="'SF Mono','Fira Code',monospace" font-size="14.5" fill="{title_col}" font-weight="700" letter-spacing="1.8">3D ISOMETRIC CONTRIBUTION CITY</text>
-    <text x="1148" y="34" font-family="'SF Mono',monospace" font-size="12" fill="{sub_col}" text-anchor="end">@{USERNAME}  ·  LAST 52 WEEKS  ·  LIVE DATA</text>
+    <text x="44" y="34" font-family="'SF Mono','Fira Code',monospace" font-size="18" fill="{title_col}" font-weight="700" letter-spacing="1.4">3D ISOMETRIC CONTRIBUTION CITY</text>
+    <text x="1148" y="34" font-family="'SF Mono',monospace" font-size="14.5" fill="{sub_col}" text-anchor="end" font-weight="600">@{USERNAME}  ·  LAST 52 WEEKS</text>
 
     <!-- HUD Metric Cards (Top Left & Right) -->
     <g transform="translate(28, 56)">
       <rect width="174" height="58" rx="10" fill="{hud_bg}" stroke="{accent}" stroke-opacity="0.34" stroke-width="1"/>
-      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="10" fill="{accent}" font-weight="700" letter-spacing="1">TOTAL CONTRIBS</text>
+      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="12" fill="{accent}" font-weight="700">TOTAL</text>
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="24" fill="{title_col}" font-weight="800">{display_total:,}</text>
     </g>
     <g transform="translate(214, 56)">
       <rect width="132" height="58" rx="10" fill="{hud_bg}" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
-      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="10" fill="#38BDF8" font-weight="700" letter-spacing="1">BEST STREAK</text>
+      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="12" fill="#00F0F8" font-weight="700">STREAK</text>
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="24" fill="{title_col}" font-weight="800">{best_streak}d</text>
     </g>
     <g transform="translate(978, 56)">
       <rect width="174" height="58" rx="10" fill="{hud_bg}" stroke="{accent2}" stroke-opacity="0.38" stroke-width="1"/>
-      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="10" fill="{accent2}" font-weight="700" letter-spacing="1">PEAK / ACTIVE</text>
+      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="12" fill="{accent2}" font-weight="700">PEAK / ACTIVE</text>
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="22" fill="{title_col}" font-weight="800">{max_day} <tspan font-size="13" fill="{sub_col}" font-weight="600">/ {active_days}d</tspan></text>
     </g>
 
@@ -238,15 +238,15 @@ def render_city(days, total_year, dark=True):
     {"".join(month_labels)}
 
     <!-- Legend -->
-    <g transform="translate(28, 418)" font-family="'SF Mono',monospace" font-size="11" fill="{sub_col}">
-      <text x="0" y="9">INTENSITY:</text>
-      <rect x="80" y="1" width="13" height="11" rx="2" fill="{palette[0][0]}"/>
-      <rect x="97" y="1" width="13" height="11" rx="2" fill="{palette[1][0]}"/>
-      <rect x="114" y="1" width="13" height="11" rx="2" fill="{palette[2][0]}"/>
-      <rect x="131" y="1" width="13" height="11" rx="2" fill="{palette[3][0]}"/>
-      <rect x="148" y="1" width="13" height="11" rx="2" fill="{palette[4][0]}"/>
-      <text x="170" y="9">LOW -&gt; PEAK</text>
-      <text x="1124" y="9" text-anchor="end">AUTO-SYNCED DAILY VIA GITHUB ACTIONS</text>
+    <g transform="translate(28, 414)" font-family="'SF Mono',monospace" font-size="14" fill="{sub_col}" font-weight="700">
+      <text x="0" y="11">INTENSITY:</text>
+      <rect x="98" y="0" width="15" height="14" rx="3" fill="{palette[0][0]}"/>
+      <rect x="118" y="0" width="15" height="14" rx="3" fill="{palette[1][0]}"/>
+      <rect x="138" y="0" width="15" height="14" rx="3" fill="{palette[2][0]}"/>
+      <rect x="158" y="0" width="15" height="14" rx="3" fill="{palette[3][0]}"/>
+      <rect x="178" y="0" width="15" height="14" rx="3" fill="{palette[4][0]}"/>
+      <text x="204" y="11">LOW -&gt; PEAK</text>
+      <text x="1124" y="11" text-anchor="end">SYNCED DAILY VIA GITHUB ACTIONS</text>
     </g>
 
     <rect x="0" y="{H - 4}" width="{W}" height="4" fill="url(#c3Bar)" opacity="0.9"/>
