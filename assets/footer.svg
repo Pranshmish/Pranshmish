@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 96" width="1180" height="96">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="fAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="fGlow" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="fClip"><rect width="1180" height="96" rx="14" ry="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1180" height="96" fill="url(#fBg)"/>
+    <rect x="0.5" y="0.5" width="1179" height="95" rx="14" ry="14" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+
+    <!-- Subtle symmetric circuit traces -->
+    <path d="M 40 48 L 280 48 L 305 28 L 380 28" fill="none" stroke="rgba(124,58,237,0.32)" stroke-width="1.2"/>
+    <path d="M 1140 48 L 900 48 L 875 28 L 800 28" fill="none" stroke="rgba(16,185,129,0.32)" stroke-width="1.2"/>
+    <path d="M 100 66 L 260 66 L 285 48" fill="none" stroke="rgba(34,211,238,0.22)" stroke-width="1"/>
+    <path d="M 1080 66 L 920 66 L 895 48" fill="none" stroke="rgba(34,211,238,0.22)" stroke-width="1"/>
+
+    <circle cx="40" cy="48" r="2.8" fill="#7C3AED"/>
+    <circle cx="1140" cy="48" r="2.8" fill="#10B981"/>
+    <circle cx="380" cy="28" r="2.4" fill="#22D3EE"/>
+    <circle cx="800" cy="28" r="2.4" fill="#22D3EE"/>
+
+    <!-- Animated pulse dot left/right -->
+    <circle r="3" fill="#22D3EE" filter="url(#fGlow)">
+      <animateMotion dur="3.4s" repeatCount="indefinite" path="M 40 48 L 280 48 L 305 28 L 380 28"/>
+    </circle>
+    <circle r="3" fill="#10B981" filter="url(#fGlow)">
+      <animateMotion dur="3.4s" repeatCount="indefinite" path="M 1140 48 L 900 48 L 875 28 L 800 28"/>
+    </circle>
+
+    <!-- Center Readout -->
+    <text x="590" y="45" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#F8FAFC" text-anchor="middle" font-weight="600" letter-spacing="1.2">&gt; building intelligence at the edge_</text>
+    <text x="590" y="68" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#64748B" text-anchor="middle" letter-spacing="1.6">PRANSHUL MISHRA  ·  SYNAPSENSE  ·  GORAKHPUR, IN</text>
+
+    <!-- Bottom glowing bar -->
+    <rect x="0" y="92" width="1180" height="4" fill="url(#fAccent)" opacity="0.8">
+      <animate attributeName="opacity" values="0.45;0.95;0.45" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

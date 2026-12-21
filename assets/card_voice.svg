@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 156" width="560" height="156">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A13"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="cLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cClip"><rect width="560" height="156" rx="13" ry="13"/></clipPath>
+  </defs>
+  <g clip-path="url(#cClip)">
+    <rect width="560" height="156" fill="url(#cBg)"/>
+    <circle cx="515" cy="18" r="95" fill="#38BDF8" opacity="0.06"/>
+    <rect x="0.6" y="0.6" width="558.8" height="154.8" rx="13" ry="13" fill="none" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1"/>
+    <rect x="0" y="0" width="560" height="2.8" fill="url(#cLine)"/>
+
+    <!-- Icon Box -->
+    <g transform="translate(22, 24)">
+      <rect width="46" height="46" rx="10" fill="rgba(56,189,248,0.13)" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+      <rect x="11" y="18" width="3.5" height="10" rx="1.7" fill="#38BDF8"><animate attributeName="height" values="10;22;10" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="18;12;18" dur="1.1s" repeatCount="indefinite"/></rect><rect x="17.5" y="13" width="3.5" height="20" rx="1.7" fill="#38BDF8"><animate attributeName="height" values="20;8;20" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="13;19;13" dur="1.3s" repeatCount="indefinite"/></rect><rect x="24" y="16" width="3.5" height="14" rx="1.7" fill="#38BDF8"><animate attributeName="height" values="14;24;14" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="16;11;16" dur="0.9s" repeatCount="indefinite"/></rect><rect x="30.5" y="20" width="3.5" height="6" rx="1.7" fill="#38BDF8"><animate attributeName="height" values="6;18;6" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="20;14;20" dur="1.2s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <!-- Title & Tag -->
+    <text x="82" y="44" font-family="'SF Mono','Fira Code',monospace" font-size="18" fill="#F8FAFC" font-weight="700">AI-Voice-Detection</text>
+    <text x="82" y="64" font-family="'SF Mono','Fira Code',monospace" font-size="10.5" fill="#38BDF8" letter-spacing="1.2">AUDIO AI // CLASSIFICATION ENGINE</text>
+
+    <!-- Status Pill -->
+    <g transform="translate(442, 24)">
+      <rect width="96" height="22" rx="11" fill="rgba(56,189,248,0.13)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+      <circle cx="13" cy="11" r="3" fill="#38BDF8" filter="url(#cGlow)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.9s" repeatCount="indefinite"/>
+      </circle>
+      <text x="23" y="14.5" font-family="'SF Mono',monospace" font-size="9" fill="#E2E8F0" font-weight="600" letter-spacing="0.7">BUILD</text>
+    </g>
+
+    <!-- Description -->
+    <text x="24" y="96" font-family="'Inter','Segoe UI',sans-serif" font-size="12.5" fill="#CBD5E1">AI-based voice detection system built for fast acoustic signal</text>
+    <text x="24" y="114" font-family="'Inter','Segoe UI',sans-serif" font-size="12.5" fill="#94A3B8">analysis, classification, and automated audio pipelines.</text>
+
+    <!-- Footer Bar -->
+    <line x1="24" y1="126" x2="536" y2="126" stroke="rgba(148,163,184,0.12)" stroke-width="1"/>
+    <circle cx="30" cy="140" r="3.6" fill="#38BDF8"/>
+    <text x="41" y="143.5" font-family="'SF Mono',monospace" font-size="10.5" fill="#CBD5E1">Python  ·  Audio ML</text>
+    <text x="536" y="143.5" font-family="'SF Mono',monospace" font-size="10.5" fill="#38BDF8" text-anchor="end">VIEW REPO  -&gt;</text>
+  </g>
+</svg>
