@@ -32,7 +32,7 @@
         <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
       </circle>
       <text x="16" y="0" font-size="11.5" fill="#E2E8F0" font-weight="700" letter-spacing="1.8">EDGE AI EXECUTION PIPELINE</text>
-      <text x="278" y="0" font-size="10.5" fill="#475569">// SENSOR-TO-ACTUATOR ARCHITECTURE</text>
+      <text x="278" y="0" font-size="10.5" fill="#94A3B8">// SENSOR-TO-ACTUATOR ARCHITECTURE</text>
       <text x="1124" y="0" font-size="10" fill="#10B981" text-anchor="end">BUS: DMA · ZERO-COPY</text>
     </g>
 
@@ -100,7 +100,7 @@
         <text x="0" y="0">ESP32 / ARM Cortex-M</text>
         <text x="0" y="16">RISC-V · Raspberry Pi</text>
       </g>
-      <text x="16" y="136" font-family="'SF Mono',monospace" font-size="9.5" fill="#64748B">SPI · I2C · UART · CSI · IMU</text>
+      <text x="16" y="136" font-family="'SF Mono',monospace" font-size="9.5" fill="#CBD5E1">SPI · I2C · UART · CSI · IMU</text>
     </g>
 
     <!-- STAGE 02: BARE-METAL & RTOS -->
@@ -118,7 +118,7 @@
       </polyline>
       <g transform="translate(16, 110)" font-family="'SF Mono',monospace" font-size="10.5" fill="#94A3B8">
         <text x="0" y="0">C/C++20 · FreeRTOS</text>
-        <text x="0" y="26" font-size="9.5" fill="#64748B">DMA · ISR · Ring Buffers</text>
+        <text x="0" y="26" font-size="9.5" fill="#CBD5E1">DMA · ISR · Ring Buffers</text>
       </g>
     </g>
 
@@ -144,9 +144,9 @@
         <circle cx="36" cy="28" r="3.4" fill="#22D3EE"/>
         <circle cx="64" cy="18" r="3.8" fill="#10B981" filter="url(#aGlow)"/>
         <text x="80" y="16" font-family="'SF Mono',monospace" font-size="10.2" fill="#CBD5E1">INT8 Quantized</text>
-        <text x="80" y="30" font-family="'SF Mono',monospace" font-size="9.5" fill="#64748B">On-Device SLM</text>
+        <text x="80" y="30" font-family="'SF Mono',monospace" font-size="9.5" fill="#CBD5E1">On-Device SLM</text>
       </g>
-      <text x="16" y="136" font-family="'SF Mono',monospace" font-size="9.5" fill="#64748B">TFLite Micro · ONNX · PyTorch</text>
+      <text x="16" y="136" font-family="'SF Mono',monospace" font-size="9.5" fill="#CBD5E1">TFLite Micro · ONNX · PyTorch</text>
     </g>
 
     <!-- STAGE 04: AUTONOMY & MESH -->
@@ -171,7 +171,7 @@
         <text x="0" y="0">ROS 2 · OpenCV Vision</text>
         <text x="0" y="16">SynapSense Fleet</text>
       </g>
-      <text x="16" y="136" font-family="'SF Mono',monospace" font-size="9.5" fill="#64748B">Closed-Loop · Decentralized</text>
+      <text x="16" y="136" font-family="'SF Mono',monospace" font-size="9.5" fill="#CBD5E1">Closed-Loop · Decentralized</text>
     </g>
 
     <!-- Feedback Label -->

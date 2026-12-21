@@ -41,7 +41,7 @@
 
     <!-- Center Readout -->
     <text x="590" y="45" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#F8FAFC" text-anchor="middle" font-weight="600" letter-spacing="1.2">&gt; building intelligence at the edge_</text>
-    <text x="590" y="68" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#64748B" text-anchor="middle" letter-spacing="1.6">PRANSHUL MISHRA  ·  SYNAPSENSE  ·  GORAKHPUR, IN</text>
+    <text x="590" y="68" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#94A3B8" text-anchor="middle" letter-spacing="1.6">PRANSHUL MISHRA  ·  SYNAPSENSE  ·  GORAKHPUR, IN</text>
 
     <!-- Bottom glowing bar -->
     <rect x="0" y="92" width="1180" height="4" fill="url(#fAccent)" opacity="0.8">

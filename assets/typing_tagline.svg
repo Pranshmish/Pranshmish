@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 38" width="1180" height="38">
+  <defs>
+    <linearGradient id="ttGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <filter id="ttGlow" x="-5%" y="-40%" width="110%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="210" y="3" width="760" height="32" rx="16" fill="#070C17" stroke="rgba(34,211,238,0.28)" stroke-width="1"/>
+  <circle cx="230" cy="19" r="3" fill="#10B981" filter="url(#ttGlow)">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="950" cy="19" r="3" fill="#7C3AED" filter="url(#ttGlow)">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <g filter="url(#ttGlow)">
+    <text x="590" y="24" font-family="'SF Mono','Fira Code','Cascadia Code',monospace" font-size="13" fill="url(#ttGrad)" text-anchor="middle" font-weight="600" letter-spacing="1.6" opacity="0">BUILDING INTELLIGENCE AT THE EDGE  //  WHERE SILICON MEETS AI<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.020;0.210;0.250;1" dur="16.0s" repeatCount="indefinite"/></text><text x="590" y="24" font-family="'SF Mono','Fira Code','Cascadia Code',monospace" font-size="13" fill="url(#ttGrad)" text-anchor="middle" font-weight="600" letter-spacing="1.6" opacity="0">BARE-METAL C/C++  ·  FREERTOS  ·  MICROCONTROLLER SLM RUNTIMES<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;0.460;0.500;1" dur="16.0s" repeatCount="indefinite"/></text><text x="590" y="24" font-family="'SF Mono','Fira Code','Cascadia Code',monospace" font-size="13" fill="url(#ttGrad)" text-anchor="middle" font-weight="600" letter-spacing="1.6" opacity="0">TINYML INFERENCE  ·  INT8 QUANTIZATION  ·  ROS 2 AUTONOMY<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.520;0.710;0.750;1" dur="16.0s" repeatCount="indefinite"/></text><text x="590" y="24" font-family="'SF Mono','Fira Code','Cascadia Code',monospace" font-size="13" fill="url(#ttGrad)" text-anchor="middle" font-weight="600" letter-spacing="1.6" opacity="0">FOUNDER @ SYNAPSENSE  ·  RESEARCH INTERN @ NIT PATNA<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.750;0.770;0.960;1" dur="16.0s" repeatCount="indefinite"/></text>
+  </g>
+</svg>
