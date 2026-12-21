@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Pranshul Mishra&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1135, Total PRs: 14, Total Issues: 7, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1145, Total PRs: 14, Total Issues: 7, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #00F0F8;
+      fill: #00E8F8;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #00E8F8;
+      stroke: #00F0F8;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #00E8F8;
+      stroke: #00F0F8;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 191.62806642354548;
+        stroke-dashoffset: 191.578829467953;
       }
     }
   
