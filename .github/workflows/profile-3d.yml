@@ -8,7 +8,6 @@ on:
     branches:
       - main
     paths:
-      - "profile-3d-settings.json"
       - ".github/workflows/profile-3d.yml"
 
 permissions:
@@ -21,11 +20,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Generate 3D Contribution SVGs
+        uses: yoshi389111/github-profile-3d-contrib@0.8.1
         env:
-          GITHUB_TOKEN: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: "profile-3d-settings.json"
 
       - name: Commit & Push 3D Contrib SVGs
         run: |
