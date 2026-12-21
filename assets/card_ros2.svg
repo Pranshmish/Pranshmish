@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 156" width="560" height="156">
   <defs>
     <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0B0F"/>
-      <stop offset="100%" stop-color="#12141B"/>
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="100%" stop-color="#0F1624"/>
     </linearGradient>
     <linearGradient id="cLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.95"/>
