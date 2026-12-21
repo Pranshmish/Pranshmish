@@ -4,11 +4,6 @@ on:
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/workflows/profile-3d.yml"
 
 permissions:
   contents: write
@@ -16,15 +11,17 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate 3D Contribution SVGs
-        uses: yoshi389111/github-profile-3d-contrib@0.8.1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate 3D Isometric Contribution City
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: python scripts/generate_3d_city.py
 
       - name: Commit & Push 3D Contrib SVGs
         run: |
