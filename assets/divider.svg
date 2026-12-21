@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 42" width="1180" height="42">
   <defs>
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#7C3AED" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.95"/>
-      <stop offset="78%" stop-color="#10B981" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF2E63" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FF2E63" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#F8FAFC" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
     </linearGradient>
     <filter id="sigGlow" x="-10%" y="-80%" width="120%" height="260%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
@@ -13,14 +13,14 @@
     </filter>
     <path id="oscPath" d="M 0 21 L 470 21 L 488 21 L 498 8 L 510 34 L 522 10 L 534 31 L 544 16 L 554 25 L 564 21 L 616 21 L 626 14 L 636 28 L 646 9 L 656 33 L 668 18 L 678 21 L 1180 21"/>
   </defs>
-  <line x1="20" y1="21" x2="1160" y2="21" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+  <line x1="20" y1="21" x2="1160" y2="21" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
   <use href="#oscPath" fill="none" stroke="url(#lineGrad)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#sigGlow)" stroke-dasharray="180 1200">
     <animate attributeName="stroke-dashoffset" from="180" to="-1200" dur="3.6s" repeatCount="indefinite"/>
   </use>
-  <circle r="3.2" fill="#22D3EE" filter="url(#sigGlow)">
+  <circle r="3.2" fill="#00D4FF" filter="url(#sigGlow)">
     <animateMotion dur="3.6s" repeatCount="indefinite" path="M 0 21 L 470 21 L 488 21 L 498 8 L 510 34 L 522 10 L 534 31 L 544 16 L 554 25 L 564 21 L 616 21 L 626 14 L 636 28 L 646 9 L 656 33 L 668 18 L 678 21 L 1180 21"/>
   </circle>
-  <circle cx="590" cy="21" r="2.5" fill="#10B981" opacity="0.8">
+  <circle cx="590" cy="21" r="2.5" fill="#F8FAFC" opacity="0.8">
     <animate attributeName="r" values="2;4;2" dur="2.2s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite"/>
   </circle>

@@ -62,20 +62,20 @@ def render_city(days, total_year, dark=True):
     total, max_day, active_days, best_streak = compute_stats(days)
 
     if dark:
-        bg0, bg1, border = "#02050C", "#070E1F", "rgba(34,211,238,0.28)"
-        plate_top, plate_l, plate_r = "#0A1120", "#050A14", "#030710"
-        title_col, sub_col, hud_bg = "#F8FAFC", "#94A3B8", "rgba(10,16,32,0.86)"
-        # level 0..4 (top, left, right)
+        bg0, bg1, border = "#040406", "#0B0C10", "rgba(255,255,255,0.16)"
+        plate_top, plate_l, plate_r = "#101218", "#0A0B0F", "#050507"
+        title_col, sub_col, hud_bg = "#FFFFFF", "#94A3B8", "rgba(12,13,18,0.88)"
+        # level 0..4 (top, left, right) — Matte Carbon -> Molten Crimson -> Solar Amber -> Electric Ice -> White Ice
         palette = [
-            ("#111B2E", "#0B1220", "#070D17"),  # 0
-            ("#5B21B6", "#3B157A", "#260D52"),  # 1
-            ("#7C3AED", "#5422B0", "#39167A"),  # 2
-            ("#22D3EE", "#0E8AA6", "#095B70"),  # 3
-            ("#10B981", "#087F5B", "#055940"),  # 4
+            ("#171923", "#0F1118", "#0A0B10"),  # 0
+            ("#9D174D", "#6E0F35", "#4A0A23"),  # 1
+            ("#FF2E63", "#B81943", "#7F102E"),  # 2
+            ("#FF8A3D", "#B85818", "#7D390D"),  # 3
+            ("#00D4FF", "#0489A8", "#035E75"),  # 4
         ]
-        accent = "#22D3EE"
-        accent2 = "#10B981"
-        glow_col = "#22D3EE"
+        accent = "#00D4FF"
+        accent2 = "#FF2E63"
+        glow_col = "#FF2E63"
     else:
         bg0, bg1, border = "#FFFFFF", "#F1F5F9", "rgba(37,99,235,0.22)"
         plate_top, plate_l, plate_r = "#E2E8F0", "#CBD5E1", "#94A3B8"
@@ -193,9 +193,9 @@ def render_city(days, total_year, dark=True):
       <stop offset="100%" stop-color="{bg0}" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="c3Bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="50%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#10B981"/>
+      <stop offset="0%" stop-color="#FF2E63"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
     </linearGradient>
     <filter id="c3Soft" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
@@ -222,8 +222,8 @@ def render_city(days, total_year, dark=True):
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="24" fill="{title_col}" font-weight="800">{display_total:,}</text>
     </g>
     <g transform="translate(214, 56)">
-      <rect width="132" height="58" rx="10" fill="{hud_bg}" stroke="#7C3AED" stroke-opacity="0.4" stroke-width="1"/>
-      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="8.8" fill="#A78BFA" font-weight="700" letter-spacing="1.2">BEST STREAK</text>
+      <rect width="132" height="58" rx="10" fill="{hud_bg}" stroke="#FF8A3D" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="8.8" fill="#FF8A3D" font-weight="700" letter-spacing="1.2">BEST STREAK</text>
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="24" fill="{title_col}" font-weight="800">{best_streak}d</text>
     </g>
     <g transform="translate(978, 56)">

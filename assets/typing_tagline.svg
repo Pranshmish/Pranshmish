@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 38" width="1180" height="38">
   <defs>
     <linearGradient id="ttGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#A78BFA"/>
-      <stop offset="50%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#6EE7B7"/>
+      <stop offset="0%" stop-color="#FF6B8E"/>
+      <stop offset="50%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
     </linearGradient>
     <filter id="ttGlow" x="-5%" y="-40%" width="110%" height="180%">
       <feGaussianBlur stdDeviation="1.8" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <rect x="210" y="3" width="760" height="32" rx="16" fill="#070C17" stroke="rgba(34,211,238,0.28)" stroke-width="1"/>
-  <circle cx="230" cy="19" r="3" fill="#10B981" filter="url(#ttGlow)">
+  <rect x="210" y="3" width="760" height="32" rx="16" fill="#0B0C10" stroke="rgba(0,212,255,0.28)" stroke-width="1"/>
+  <circle cx="230" cy="19" r="3" fill="#F8FAFC" filter="url(#ttGlow)">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="950" cy="19" r="3" fill="#7C3AED" filter="url(#ttGlow)">
+  <circle cx="950" cy="19" r="3" fill="#FF2E63" filter="url(#ttGlow)">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite"/>
   </circle>
   <g filter="url(#ttGlow)">

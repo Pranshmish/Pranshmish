@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=Pranshmish&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7C3AED&icon_color=22D3EE&text_color=94A3B8&ring_color=10B981
+          options: username=Pranshmish&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0B0C10&title_color=FF2E63&icon_color=00D4FF&text_color=E2E8F0&ring_color=00D4FF
           path: generated/stats.svg
           token: ${{ secrets.PAT_TOKEN }}
 
@@ -46,13 +46,13 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=Pranshmish&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7C3AED&text_color=94A3B8
+          options: username=Pranshmish&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0C10&title_color=FF2E63&text_color=E2E8F0
           path: generated/langs.svg
           token: ${{ secrets.PAT_TOKEN }}
 
       - name: Generate GitHub Streak Stats Card
         run: |
-          curl -s "https://streak-stats.demolab.com/?user=Pranshmish&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=22D3EE&currStreakLabel=10B981" -o generated/streak.svg
+          curl -s "https://streak-stats.demolab.com/?user=Pranshmish&theme=tokyonight&hide_border=true&background=0B0C10&ring=FF2E63&fire=00D4FF&currStreakLabel=FF8A3D" -o generated/streak.svg
 
       - name: Commit and Push SVG Cards
         run: |

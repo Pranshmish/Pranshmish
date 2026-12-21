@@ -10,9 +10,9 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="c3Bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="50%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#10B981"/>
+      <stop offset="0%" stop-color="#FF2E63"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
     </linearGradient>
     <filter id="c3Soft" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
@@ -39,8 +39,8 @@
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="24" fill="#0F172A" font-weight="800">1,183</text>
     </g>
     <g transform="translate(214, 56)">
-      <rect width="132" height="58" rx="10" fill="rgba(255,255,255,0.92)" stroke="#7C3AED" stroke-opacity="0.4" stroke-width="1"/>
-      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="8.8" fill="#A78BFA" font-weight="700" letter-spacing="1.2">BEST STREAK</text>
+      <rect width="132" height="58" rx="10" fill="rgba(255,255,255,0.92)" stroke="#FF8A3D" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="8.8" fill="#FF8A3D" font-weight="700" letter-spacing="1.2">BEST STREAK</text>
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="24" fill="#0F172A" font-weight="800">36d</text>
     </g>
     <g transform="translate(978, 56)">
