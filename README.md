@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="light.svg?v=3">
-    <img alt="Pranshul Mishra - 3D Edge AI Engineer and Founder at SynapSense" src="dark.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="dark.svg?v=4">
+    <source media="(prefers-color-scheme: light)" srcset="light.svg?v=4">
+    <img alt="Pranshul Mishra - 3D Edge AI Engineer and Founder at SynapSense" src="dark.svg?v=4" width="100%">
   </picture>
 </div>
 
@@ -65,7 +65,7 @@
 </p>
 <p align="center">
   <img src="generated/langs.svg?v=6" width="37.2%" alt="Top Languages">
-  <img src="assets/radar.svg" width="61.8%" alt="Engineering Skill Radar">
+  <img src="assets/radar.svg?v=2" width="61.8%" alt="Engineering Skill Radar">
 </p>
 
 <br>
@@ -76,9 +76,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-gitblock.svg">
-    <img alt="3D Isometric Contribution City" src="profile-3d-contrib/profile-night-rainbow.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-gitblock.svg?v=2">
+    <img alt="3D Isometric Contribution City" src="profile-3d-contrib/profile-night-rainbow.svg?v=2" width="100%">
   </picture>
 </div>
 
