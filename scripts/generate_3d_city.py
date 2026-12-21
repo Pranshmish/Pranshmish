@@ -212,23 +212,23 @@ def render_city(days, total_year, dark=True):
     <circle cx="30" cy="30" r="3.6" fill="{accent2}" filter="url(#c3Soft)">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="44" y="34" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="{title_col}" font-weight="700" letter-spacing="1.8">3D ISOMETRIC CONTRIBUTION CITY</text>
-    <text x="1148" y="34" font-family="'SF Mono',monospace" font-size="10.2" fill="{sub_col}" text-anchor="end">@{USERNAME}  ·  LAST 52 WEEKS  ·  LIVE DATA</text>
+    <text x="44" y="34" font-family="'SF Mono','Fira Code',monospace" font-size="14.5" fill="{title_col}" font-weight="700" letter-spacing="1.8">3D ISOMETRIC CONTRIBUTION CITY</text>
+    <text x="1148" y="34" font-family="'SF Mono',monospace" font-size="12" fill="{sub_col}" text-anchor="end">@{USERNAME}  ·  LAST 52 WEEKS  ·  LIVE DATA</text>
 
     <!-- HUD Metric Cards (Top Left & Right) -->
     <g transform="translate(28, 56)">
       <rect width="174" height="58" rx="10" fill="{hud_bg}" stroke="{accent}" stroke-opacity="0.34" stroke-width="1"/>
-      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="8.8" fill="{accent}" font-weight="700" letter-spacing="1.2">TOTAL CONTRIBUTIONS</text>
+      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="10" fill="{accent}" font-weight="700" letter-spacing="1">TOTAL CONTRIBS</text>
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="24" fill="{title_col}" font-weight="800">{display_total:,}</text>
     </g>
     <g transform="translate(214, 56)">
       <rect width="132" height="58" rx="10" fill="{hud_bg}" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
-      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="8.8" fill="#38BDF8" font-weight="700" letter-spacing="1.2">BEST STREAK</text>
+      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="10" fill="#38BDF8" font-weight="700" letter-spacing="1">BEST STREAK</text>
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="24" fill="{title_col}" font-weight="800">{best_streak}d</text>
     </g>
     <g transform="translate(978, 56)">
       <rect width="174" height="58" rx="10" fill="{hud_bg}" stroke="{accent2}" stroke-opacity="0.38" stroke-width="1"/>
-      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="8.8" fill="{accent2}" font-weight="700" letter-spacing="1.2">PEAK DAY / ACTIVE</text>
+      <text x="14" y="21" font-family="'SF Mono',monospace" font-size="10" fill="{accent2}" font-weight="700" letter-spacing="1">PEAK / ACTIVE</text>
       <text x="14" y="46" font-family="'Inter','Segoe UI',sans-serif" font-size="22" fill="{title_col}" font-weight="800">{max_day} <tspan font-size="13" fill="{sub_col}" font-weight="600">/ {active_days}d</tspan></text>
     </g>
 
@@ -238,14 +238,14 @@ def render_city(days, total_year, dark=True):
     {"".join(month_labels)}
 
     <!-- Legend -->
-    <g transform="translate(28, 418)" font-family="'SF Mono',monospace" font-size="9" fill="{sub_col}">
+    <g transform="translate(28, 418)" font-family="'SF Mono',monospace" font-size="11" fill="{sub_col}">
       <text x="0" y="9">INTENSITY:</text>
-      <rect x="68" y="1" width="12" height="10" rx="2" fill="{palette[0][0]}"/>
-      <rect x="84" y="1" width="12" height="10" rx="2" fill="{palette[1][0]}"/>
-      <rect x="100" y="1" width="12" height="10" rx="2" fill="{palette[2][0]}"/>
-      <rect x="116" y="1" width="12" height="10" rx="2" fill="{palette[3][0]}"/>
-      <rect x="132" y="1" width="12" height="10" rx="2" fill="{palette[4][0]}"/>
-      <text x="152" y="9">LOW -&gt; PEAK</text>
+      <rect x="80" y="1" width="13" height="11" rx="2" fill="{palette[0][0]}"/>
+      <rect x="97" y="1" width="13" height="11" rx="2" fill="{palette[1][0]}"/>
+      <rect x="114" y="1" width="13" height="11" rx="2" fill="{palette[2][0]}"/>
+      <rect x="131" y="1" width="13" height="11" rx="2" fill="{palette[3][0]}"/>
+      <rect x="148" y="1" width="13" height="11" rx="2" fill="{palette[4][0]}"/>
+      <text x="170" y="9">LOW -&gt; PEAK</text>
       <text x="1124" y="9" text-anchor="end">AUTO-SYNCED DAILY VIA GITHUB ACTIONS</text>
     </g>
 

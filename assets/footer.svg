@@ -23,8 +23,8 @@
     <path d="M 1144 48 L 870 48 L 842 28 L 770 28" fill="none" stroke="rgba(224,242,254,0.28)" stroke-width="1.2"/>
     <circle r="3" fill="#00D4FF" filter="url(#fGlow)"><animateMotion dur="3.2s" repeatCount="indefinite" path="M 36 48 L 310 48 L 338 28 L 410 28"/></circle>
     <circle r="3" fill="#FFFFFF" filter="url(#fGlow)"><animateMotion dur="3.2s" repeatCount="indefinite" path="M 1144 48 L 870 48 L 842 28 L 770 28"/></circle>
-    <text x="590" y="45" font-family="'SF Mono','Fira Code',monospace" font-size="13.5" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="1.4">&gt; building intelligence at the edge_</text>
-    <text x="590" y="68" font-family="'SF Mono',monospace" font-size="9.6" fill="#94A3B8" text-anchor="middle" letter-spacing="1.8">PRANSHUL MISHRA  ·  SYNAPSENSE  ·  GORAKHPUR, IN</text>
+    <text x="590" y="45" font-family="'SF Mono','Fira Code',monospace" font-size="16.5" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="1.4">&gt; building intelligence at the edge_</text>
+    <text x="590" y="68" font-family="'SF Mono',monospace" font-size="11.8" fill="#94A3B8" text-anchor="middle" letter-spacing="1.8">PRANSHUL MISHRA  ·  SYNAPSENSE  ·  GORAKHPUR, IN</text>
     <rect x="0" y="93" width="1180" height="3" fill="url(#fEdge)" opacity="0.85"/>
   </g>
 </svg>
