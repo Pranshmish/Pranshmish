@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-10-30 23:31:31 UTC",
-    "date": "2026-10-30",
-    "scope": "architecture",
-    "type": "docs",
-    "module": "System Architecture",
-    "title": "document decentralized edge node failover and topology specs",
-    "highlights": [
-      "Updated network topology graph for autonomous edge clusters",
-      "Defined node self-healing protocol during intermittent connectivity",
-      "Refreshed architectural decision record (ADR)"
-    ],
-    "telemetry": {
-      "spec_version": "v2.4",
-      "topology": "Peer-to-Peer Mesh",
-      "consensus": "Raft-Light"
-    }
-  },
-  {
     "timestamp": "2026-10-31 23:13:39 UTC",
     "date": "2026-10-31",
     "scope": "edge-ai",
@@ -904,6 +886,24 @@
       "fps": 42.8,
       "resolution": "640x480",
       "precision": "FP16"
+    }
+  },
+  {
+    "timestamp": "2026-12-22 02:00:14 UTC",
+    "date": "2026-12-22",
+    "scope": "embedded",
+    "type": "fix",
+    "module": "Embedded Sensor Layer",
+    "title": "refine circular ring buffer boundary checks and DMA sync",
+    "highlights": [
+      "Hardened edge sensor stream ingestion routines against packet drops",
+      "Validated thread-safe DMA buffer exchange mechanism",
+      "Updated hardware communication diagnostics"
+    ],
+    "telemetry": {
+      "hardware": "ESP32 / Microcontrollers",
+      "protocol": "SPI / I2C / UART",
+      "throughput_kbps": 1250
     }
   }
 ]
